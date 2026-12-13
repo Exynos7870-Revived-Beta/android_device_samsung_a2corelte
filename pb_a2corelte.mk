@@ -20,7 +20,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/base.mk)
 
 # Inherit some common TWRP stuff
-$(call inherit-product, vendor/twrp/config/common.mk)
+$(call inherit-product, vendor/pb/config/common.mk)
 
 PRODUCT_RELEASE_NAME := a2corelte
 
@@ -29,7 +29,7 @@ PRODUCT_HOST_PACKAGES += dtbhtoolExynos
 
 # Device identifier. This must come after all inclusions
 PRODUCT_DEVICE := a2corelte
-PRODUCT_NAME := twrp_a2corelte
+PRODUCT_NAME := pb_a2corelte
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := Samsung Galaxy A2 Core
 PRODUCT_MANUFACTURER := samsung
