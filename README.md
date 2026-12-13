@@ -1,6 +1,6 @@
-# TWRP for the Samsung Galaxy J6
+# OrangeFox for the Samsung Galaxy A2 Core
 
-TWRP device tree for Samsung Galaxy J6 (`a2corelte`), based on the TWRP AOSP 12.1 manifest.
+OrangeFox device tree for Samsung Galaxy A2 Core (`a2corelte`, Exynos 7870), based on Android 12.1.
 
 ## Build
 ```bash
